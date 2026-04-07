@@ -1,0 +1,35 @@
+{
+  "name": "cf_ai_project_planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Project idea to execution planner built with Cloudflare Agents",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && wrangler deploy",
+    "types": "wrangler types env.d.ts --include-runtime false",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "agents": "^0.8.1",
+    "ai": "^6.0.137",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "workers-ai-provider": "^3.1.7",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-decorators": "^7.29.0",
+    "@cloudflare/vite-plugin": "^1.30.1",
+    "@cloudflare/workers-types": "^4.20260317.1",
+    "@rolldown/plugin-babel": "^0.2.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.2",
+    "wrangler": "^4.77.0"
+  }
+}
